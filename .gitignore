@@ -1,0 +1,5 @@
+# Archivos locales
+.env
+*.log
+node_modules/
+!.env.example
